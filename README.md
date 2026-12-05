@@ -139,9 +139,9 @@
 ### ⚡ Recent Github Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#5486](https://github.com/OCA/l10n-italy/pull/5486) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
-2. 🎉 Merged PR [#5473](https://github.com/OCA/l10n-italy/pull/5473) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
-3. 🗣 Commented on [#5473](https://github.com/OCA/l10n-italy/pull/5473#issuecomment-7216448145) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
-4. 💪 Opened PR [#5473](https://github.com/OCA/l10n-italy/pull/5473) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
-5. 💪 Opened PR [#1013](https://github.com/OCA/account-payment/pull/1013) in [OCA/account-payment](https://github.com/OCA/account-payment)
+1. 💪 Opened PR [#5489](https://github.com/OCA/l10n-italy/pull/5489) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
+2. 💪 Opened PR [#5486](https://github.com/OCA/l10n-italy/pull/5486) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
+3. 🎉 Merged PR [#5473](https://github.com/OCA/l10n-italy/pull/5473) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
+4. 🗣 Commented on [#5473](https://github.com/OCA/l10n-italy/pull/5473#issuecomment-7216448145) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
+5. 💪 Opened PR [#5473](https://github.com/OCA/l10n-italy/pull/5473) in [OCA/l10n-italy](https://github.com/OCA/l10n-italy)
 <!--END_SECTION:activity-->
